@@ -145,3 +145,7 @@ kbd {
 .historia__final { font: 700 19px "Cinzel", serif !important; color: var(--cian) !important; }
 .historia__img { width: 100%; image-rendering: pixelated; filter: drop-shadow(0 10px 30px rgba(91, 63, 168, .6)); }
 @media (max-width: 760px) { .historia__in { grid-template-columns: 1fr; } .historia__img { max-width: 240px; margin: 0 auto; } }
+
+/* ---------- trailer */
+.trailer__marco { max-width: 1000px; margin: 0 auto; border: 3px solid var(--oro-osc); border-radius: var(--radio); overflow: hidden; background: #000; box-shadow: 0 10px 40px rgba(0, 0, 0, .6), 0 0 40px rgba(242, 193, 78, .12); }
+.trailer__video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
