@@ -6,6 +6,10 @@ Juego multijugador hecho en Unity: magos que lanzan hechizos **con la voz**. Cad
 
 **App para Windows:** [descargas/TheTricksterMagicians_Windows.zip](descargas/TheTricksterMagicians_Windows.zip): descomprimir y abrir `The Trickster Magicians.exe`. La app y la web juegan en las mismas salas.
 
+## Historia
+
+Bajo una mesa de piedra de una vieja aldea del valle duerme un grimorio que solo despierta con la palabra «¡Ábrete!». Quien lo abre firma con su nombre y se convierte en uno de los **Trickster Magicians**, magos cuya magia vive en la voz. Cada luna, el grimorio convoca a cuatro magos al claro del bosque, donde una olla encantada hierve en el centro de una estrella de piedra: quien la llene primero con los ingredientes de su receta gana el favor del grimorio. Cada mago inventa los nombres de sus hechizos y los grita para atacar, entre hongos que explotan, cristales que devuelven conjuros, raíces gigantes, la oscuridad del santuario de la luna… y un dragón que cruza el cielo quemando todo.
+
 ## Equipo
 
 | Integrante | Rol |

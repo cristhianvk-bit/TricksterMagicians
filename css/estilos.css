@@ -135,3 +135,13 @@ kbd {
   .menu a { padding: 14px 20px; border: 0; }
   .seccion { padding: 60px 16px; }
 }
+
+/* ---------- historia */
+.historia__in { display: grid; grid-template-columns: 1fr 300px; gap: 40px; align-items: center; max-width: 1000px; margin: 0 auto; }
+.historia__texto p { font-size: 17px; line-height: 1.75; color: #ddd2f2; margin: 0 0 16px; }
+.historia__texto strong { color: var(--oro); }
+.historia__capitular { font: 500 21px/1.6 "Cinzel", serif !important; color: var(--texto) !important; }
+.historia__capitular::first-letter { float: left; font: 900 64px/0.9 "Cinzel Decorative", serif; color: var(--oro); margin: 6px 10px 0 0; }
+.historia__final { font: 700 19px "Cinzel", serif !important; color: var(--cian) !important; }
+.historia__img { width: 100%; image-rendering: pixelated; filter: drop-shadow(0 10px 30px rgba(91, 63, 168, .6)); }
+@media (max-width: 760px) { .historia__in { grid-template-columns: 1fr; } .historia__img { max-width: 240px; margin: 0 auto; } }
