@@ -4,6 +4,8 @@ Juego multijugador hecho en Unity: magos que lanzan hechizos **con la voz**. Cad
 
 **Jugar:** https://cristhianvk-bit.github.io/TricksterMagicians/ (Chrome o Edge de computadora; permite el micrófono).
 
+**App para Windows:** [descargas/TheTricksterMagicians_Windows.zip](descargas/TheTricksterMagicians_Windows.zip): descomprimir y abrir `The Trickster Magicians.exe`. La app y la web juegan en las mismas salas.
+
 ## Equipo
 
 | Integrante | Rol |
@@ -26,6 +28,7 @@ Controles: WASD o flechas para moverse · E suelta el ingrediente · 1–4 hechi
 ## Estructura
 
 - `index.html`, `css/`, `js/`, `img/`: la página (portada, zona de juego, cómo se juega, héroes, mapa y equipo).
+- `descargas/`: la app de Windows en .zip.
 - `juego/`: el build Unity WebGL. Va comprimido con Gzip y «decompression fallback», así funciona en GitHub Pages.
 
 El juego no se carga hasta que se aprieta **START**. El iframe permite el micrófono para el reconocimiento de voz del navegador.
