@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Trickster Magicians — juega en el navegador</title>
+<meta name="description" content="The Trickster Magicians: magos que lanzan hechizos con la voz. Juego multijugador hecho en Unity, jugable en el navegador. Equipo liderado por Lukas Llanos.">
+<link rel="icon" href="img/heroes/mago.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="nav" id="arriba">
+  <div class="nav__in">
+    <a class="marca" href="#inicio">The Trickster Magicians</a>
+    <button class="nav__btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+    <nav id="menu" class="menu">
+      <a href="#jugar">Jugar</a>
+      <a href="#como">Cómo se juega</a>
+      <a href="#heroes">Héroes</a>
+      <a href="#mapa">El mapa</a>
+      <a href="#equipo">Equipo</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="portada" id="inicio">
+    <div class="portada__fondo" aria-hidden="true"></div>
+    <div class="portada__in">
+      <img class="portada__logo" src="img/logo.png" alt="The Trickster Magicians" width="1200" height="502">
+      <p class="portada__lema">Elige tu héroe, ponle nombre a tus hechizos… y <strong>grítalos</strong> para lanzarlos.</p>
+      <div class="portada__acciones">
+        <a class="boton boton--oro" href="#jugar">Jugar ahora</a>
+        <a class="boton" href="#como">Cómo se juega</a>
+      </div>
+      <p class="portada__nota">Multijugador de 1 a 4 · Unity WebGL · se juega en Chrome o Edge de computadora</p>
+    </div>
+  </section>
+
+  <section class="seccion" id="jugar">
+    <h2 class="titulo">Jugar</h2>
+    <div class="juego" data-juego="juego/index.html" data-titulo="The Trickster Magicians (Unity WebGL)">
+      <div class="juego__barra">
+        <button class="juego__start" type="button">▶ START</button>
+        <button class="juego__full" type="button" hidden>⛶ Pantalla completa</button>
+        <span class="juego__estado" aria-live="polite">El juego no se carga hasta que aprietes START.</span>
+      </div>
+      <div class="juego__marco">
+        <div class="juego__espera">
+          <img src="img/sala.jpg" alt="Sala de espera del juego con tres magos listos" loading="lazy">
+          <span>Aprieta START</span>
+        </div>
+      </div>
+    </div>
+    <ul class="avisos">
+      <li><strong>Micrófono:</strong> cuando el navegador pregunte, dale <em>Permitir</em>. Los hechizos se lanzan diciendo su nombre. Si no tienes micro, usa las teclas <kbd>1</kbd>–<kbd>4</kbd>.</li>
+      <li><strong>Con amigos:</strong> uno toca <em>Crear</em> y comparte el código de la sala; los demás tocan <em>Unirse</em> y lo escriben. Con todos listos, el anfitrión toca <em>EMPEZAR</em>.</li>
+      <li><strong>La primera carga tarda</strong> un poco (baja el juego entero); después el navegador lo guarda y abre más rápido.</li>
+    </ul>
+  </section>
+
+  <section class="seccion seccion--papel" id="como">
+    <h2 class="titulo">Cómo se juega</h2>
+    <ol class="pasos">
+      <li><span class="pasos__n">I</span><h3>Elige tu héroe</h3><p>En el lobby eliges entre seis héroes. Ese mismo héroe es el que aparece en la sala y en el mapa.</p></li>
+      <li><span class="pasos__n">II</span><h3>Arma la sala</h3><p>Crea una sala, únete con un código o busca una partida rápida. Cada uno toca <em>LISTO</em> y el anfitrión empieza.</p></li>
+      <li><span class="pasos__n">III</span><h3>Nombra tus hechizos</h3><p>Antes de jugar, cada mago escribe los nombres de sus hechizos. Esas son las palabras que vas a decir en voz alta.</p></li>
+      <li><span class="pasos__n">IV</span><h3>Llena tu olla</h3><p>Junta los ingredientes que pide tu receta y llévalos a la olla del centro. El que la completa primero gana.</p></li>
+      <li><span class="pasos__n">V</span><h3>Grita y lanza</h3><p>Di el nombre de tu hechizo para atacar: si golpeas a otro mago, suelta su ingrediente. Cuidado con el dragón que quema el mapa.</p></li>
+    </ol>
+    <p class="teclas">Moverse <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> o flechas · Hechizos con la voz o <kbd>1</kbd>–<kbd>4</kbd> · Soltar ingrediente <kbd>E</kbd></p>
+  </section>
+
+  <section class="seccion" id="heroes">
+    <h2 class="titulo">Héroes</h2>
+    <div class="heroes">
+      <article class="heroe"><img src="img/heroes/paladin.gif" alt="Paladín" width="552" height="480" loading="lazy"><h3>Paladín</h3><p class="heroe__titulo">El Rey Dorado</p><p>Juró proteger el reino con una sola palabra: «¡Luz!». Cuando alza la voz, hasta las sombras más viejas retroceden.</p></article>
+      <article class="heroe"><img src="img/heroes/picaro.gif" alt="Pícaro" width="552" height="480" loading="lazy"><h3>Pícaro</h3><p class="heroe__titulo">El Ladrón de Palabras</p><p>Creció robando bolsas; ahora roba hechizos. Copia el conjuro del rival y se lo devuelve con una sonrisa… y dos dagas.</p></article>
+      <article class="heroe"><img src="img/heroes/draconico.gif" alt="Dracónico" width="552" height="480" loading="lazy"><h3>Dracónico</h3><p class="heroe__titulo">Heraldo del Invierno</p><p>Último de su linaje, nació en las cumbres heladas. Su voz es un rugido que congela el aire.</p></article>
+      <article class="heroe"><img src="img/heroes/mago.gif" alt="Mago" width="552" height="480" loading="lazy"><h3>Mago</h3><p class="heroe__titulo">El Lector de Estrellas</p><p>Aprendió el idioma de las constelaciones. Con su bastón traza estrellas, y cada palabra que dice brilla un instante.</p></article>
+      <article class="heroe"><img src="img/heroes/goblin.gif" alt="Goblin" width="552" height="480" loading="lazy"><h3>Goblin</h3><p class="heroe__titulo">Terror de los Túneles</p><p>Nadie lo oye llegar. Sale de sus túneles de un salto cuando menos lo esperas, y su grito hace temblar el suelo.</p></article>
+      <article class="heroe"><img src="img/heroes/alien.gif" alt="Tussi, el alien" width="552" height="480" loading="lazy"><h3>Tussi</h3><p class="heroe__titulo">El Visitante</p><p>Cayó del cielo una noche de tormenta y aprendió nuestro idioma escuchando hechizos. Todavía confunde palabras… y eso lo hace impredecible.</p></article>
+    </div>
+  </section>
+
+  <section class="seccion seccion--papel" id="mapa">
+    <h2 class="titulo">El mapa</h2>
+    <div class="galeria">
+      <figure><img src="img/olla.jpg" alt="La olla en la plaza del centro del mapa con los seis héroes" loading="lazy"><figcaption><strong>La olla del centro.</strong> Todos pelean por llenar la misma olla. Los ingredientes aparecen en cualquier rincón.</figcaption></figure>
+      <figure><img src="img/mapa.jpg" alt="Vista del mapa entero" loading="lazy"><figcaption><strong>Zonas con trampas.</strong> Los hongos explotan, los cristales rebotan hechizos, la luna oscurece y los árboles gigantes atrapan con sus raíces.</figcaption></figure>
+      <figure><img src="img/dragon.jpg" alt="El mapa quemado después de que pasa el dragón" loading="lazy"><figcaption><strong>El dragón.</strong> Cada tanto cruza el cielo y quema lo que toca. Después de un rato, el mapa se recupera.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="seccion" id="equipo">
+    <h2 class="titulo">Equipo</h2>
+    <div class="equipo">
+      <article class="miembro miembro--lider"><img src="img/heroes/mago.gif" alt="" loading="lazy"><span class="miembro__cargo">Líder del proyecto</span><h3>Lukas Llanos</h3><p>Programación y diseño</p></article>
+      <article class="miembro"><img src="img/heroes/paladin.gif" alt="" loading="lazy"><h3>Cristhian Pacsi</h3><p>Programación y diseño</p></article>
+      <article class="miembro"><img src="img/heroes/draconico.gif" alt="" loading="lazy"><h3>Chris Rojsa</h3><p>Diseño y dirección de arte</p></article>
+      <article class="miembro"><img src="img/heroes/alien.gif" alt="" loading="lazy"><h3>Amara Quintele</h3><p>Diseño y arte de personajes</p></article>
+      <article class="miembro"><img src="img/heroes/picaro.gif" alt="" loading="lazy"><h3>Paul Chipana</h3><p>Diseño de juego y niveles</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <p>The Trickster Magicians · hecho en Unity por el equipo de Lukas Llanos</p>
+  <p class="pie__chico">Música: «Sirens in Darkness» y «Old Tower Inn» (CC0). Mapa y sprites: arte del equipo y packs con licencia libre.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
